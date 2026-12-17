@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guía Maestra de Actividades, Tareas, Talleres y Evaluaciones — Práctica Aplicada en Primeros Auxilios | UPSE 2026-2</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #cbd5e1;
+    --navy: #0f2942;
+    --navy-2: #164e63;
+    --teal: #0f766e;
+    --teal-bright: #14b8a6;
+    --teal-soft: #f0fdfa;
+    --accent: #0284c7;
+    --crimson: #b91c1c;
+    --crimson-soft: #fef2f2;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --emerald: #15803d;
+    --emerald-soft: #f0fdf4;
+    --violet: #6d28d9;
+    --violet-soft: #f5f3ff;
+    --indigo: #3730a3;
+    --shadow: 0 4px 16px rgba(15, 41, 66, 0.08);
+    --radius: 12px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1220;
+    --surface: #111c2e;
+    --surface-2: #17253b;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --border: #2a3b55;
+    --navy: #1e3a5f;
+    --navy-2: #155e75;
+    --teal: #2dd4bf;
+    --teal-bright: #5eead4;
+    --teal-soft: #0f292e;
+    --accent: #38bdf8;
+    --crimson: #f87171;
+    --crimson-soft: #2b1419;
+    --amber: #fbbf24;
+    --amber-soft: #2a2111;
+    --emerald: #4ade80;
+    --emerald-soft: #10291c;
+    --violet: #c4b5fd;
+    --violet-soft: #1f1733;
+    --indigo: #a5b4fc;
+    --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--teal); }
+
+  /* Top Navigation Bar */
+  .top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(15, 41, 66, 0.97);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    border-bottom: 2px solid #14b8a6;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .nav-brand {
+    font-weight: 800;
+    font-size: 0.92rem;
+    letter-spacing: 0.3px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-brand span.pill {
+    background: #14b8a6;
+    color: #0b1f33;
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-weight: 900;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 5px 9px;
+    border-radius: 7px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { background: rgba(255,255,255,0.14); color: #fff; }
+  .nav-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .btn-top {
+    border: 1px solid rgba(255,255,255,0.28);
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 7px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .btn-top:hover { background: rgba(255,255,255,0.22); }
+  .btn-top.primary { background: #14b8a6; color: #0b1f33; border-color: #14b8a6; }
+  .btn-top.primary:hover { background: #2dd4bf; }
+  .btn-top.pdf { background: #dc2626; color: #fff; border-color: #dc2626; }
+  .btn-top.pdf:hover { background: #ef4444; }
+
+  /* Main container */
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 22px 20px 64px 20px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1f33 0%, #0f2942 52%, #115e59 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 26px 28px;
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+    border-left: 6px solid #14b8a6;
+  }
+  .hero-kicker {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: #99f6e4;
+    font-weight: 800;
+  }
+  .hero h1 {
+    margin: 8px 0 8px 0;
+    font-size: 1.82rem;
+    line-height: 1.2;
+  }
+  .hero-sub {
+    margin: 0 0 16px 0;
+    color: #e2e8f0;
+    font-size: 0.96rem;
+    max-width: 960px;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .meta-chip {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.22);
+    color: #f8fafc;
+    padding: 4px 11px;
+    border-radius: 99px;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  /* Progress Tracker */
+  .tracker-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+  }
+  .tracker-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .tracker-title { font-weight: 800; font-size: 1.02rem; }
+  .progress-track {
+    width: 100%;
+    height: 12px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #0d9488, #16a34a);
+    transition: width 0.3s ease;
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .kpi-tile {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+  }
+  .kpi-val { font-size: 1.45rem; font-weight: 900; color: var(--teal); line-height: 1.2; }
+  .kpi-lbl { font-size: 0.78rem; color: var(--text-muted); font-weight: 700; margin-top: 3px; }
+
+  /* Sections */
+  section.block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 72px;
+  }
+  .sec-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+  }
+  .sec-kicker {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 800;
+    color: var(--teal);
+  }
+  .sec-header h2 {
+    margin: 3px 0 0 0;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+  .sec-tag {
+    background: var(--teal-soft);
+    color: var(--teal);
+    border: 1px solid var(--teal);
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-size: 0.76rem;
+    font-weight: 800;
+  }
+
+  /* Filter toolbar & Catalog */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .filter-btn {
+    padding: 6px 12px;
+    border-radius: 99px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .filter-btn:hover { border-color: var(--teal); }
+  .filter-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  .search-box {
+    flex: 1;
+    min-width: 240px;
+    max-width: 360px;
+    padding: 8px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.86rem;
+  }
+  .search-box:focus { outline: 2px solid var(--teal); border-color: var(--teal); }
+
+  .catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .act-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-top: 5px solid var(--teal);
+    border-radius: 11px;
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .act-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .act-card.done { border-color: var(--emerald); background: var(--emerald-soft); }
+  .act-card[data-cat="Actividades"] { border-top-color: #0284c7; }
+  .act-card[data-cat="Tareas"] { border-top-color: #d97706; }
+  .act-card[data-cat="Talleres"] { border-top-color: #0d9488; }
+  .act-card[data-cat="Laboratorios"] { border-top-color: #7c3aed; }
+  .act-card[data-cat="Investigación"] { border-top-color: #2563eb; }
+  .act-card[data-cat="Proyecto Final"] { border-top-color: #dc2626; }
+  .act-card[data-cat="Evaluaciones"] { border-top-color: #16a34a; }
+
+  .act-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .act-id { font-weight: 900; font-size: 0.78rem; color: var(--teal); letter-spacing: 0.4px; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    border: 1px solid transparent;
+  }
+  .b-cat { background: var(--navy); color: #fff; }
+  .b-peso { background: var(--teal-soft); color: var(--teal); border-color: var(--teal); }
+  .b-diag { background: var(--surface); color: var(--text-muted); border-color: var(--border); }
+  .b-form { background: var(--amber-soft); color: var(--amber); border-color: var(--amber); }
+  .b-sum { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald); }
+  .b-crit { background: var(--crimson-soft); color: var(--crimson); border-color: var(--crimson); }
+
+  .act-title { margin: 0; font-size: 0.96rem; font-weight: 800; line-height: 1.3; }
+  .act-desc { margin: 0; font-size: 0.84rem; color: var(--text-muted); }
+  .act-meta {
+    font-size: 0.78rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    display: grid;
+    gap: 3px;
+  }
+  .act-meta strong { color: var(--text); }
+  .act-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+  }
+  .chk-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .chk-label input { width: 16px; height: 16px; accent-color: #16a34a; cursor: pointer; }
+  .btn-sm {
+    padding: 5px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--teal);
+    background: var(--teal);
+    color: #fff;
+    font-size: 0.77rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .btn-sm:hover { opacity: 0.92; }
+  .btn-sm.ghost { background: transparent; color: var(--text); border-color: var(--border); }
+  .btn-sm.ghost:hover { border-color: var(--teal); color: var(--teal); }
+
+  /* Two-column grids */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sub-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .sub-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.04rem;
+    color: var(--teal);
+    border-bottom: 1.5px solid var(--border);
+    padding-bottom: 6px;
+  }
+  .sub-card h4 { margin: 12px 0 6px 0; font-size: 0.92rem; }
+  .sub-card ul, .sub-card ol { margin: 6px 0 10px 0; padding-left: 19px; font-size: 0.87rem; }
+  .sub-card li { margin-bottom: 5px; }
+
+  /* Callouts */
+  .callout {
+    border-left: 4px solid var(--teal);
+    background: var(--teal-soft);
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin: 12px 0;
+    font-size: 0.88rem;
+  }
+  .callout.warn { border-left-color: var(--amber); background: var(--amber-soft); }
+  .callout.ok { border-left-color: var(--emerald); background: var(--emerald-soft); }
+  .callout.crit { border-left-color: var(--crimson); background: var(--crimson-soft); }
+
+  /* Tables (never display:block on table; wrap in .table-wrap) */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 12px 0;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+    background: var(--surface);
+  }
+  th {
+    background: #0f2942;
+    color: #ffffff;
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 2px solid #14b8a6;
+    font-weight: 700;
+  }
+  td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) td { background: var(--surface-2); }
+  tfoot td {
+    background: var(--teal-soft);
+    font-weight: 800;
+    border-top: 2px solid var(--teal);
+  }
+  code {
+    font-family: Consolas, "Courier New", monospace;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 1px 5px;
+    border-radius: 5px;
+    font-size: 0.82em;
+  }
+
+  /* Rubric simulator */
+  .rubric-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: var(--teal-soft);
+    border: 1.5px solid var(--teal);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+  }
+  .rubric-score {
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: var(--teal);
+  }
+  .rubric-select {
+    width: 100%;
+    min-width: 165px;
+    padding: 6px 8px;
+    border-radius: 7px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .preset-pill {
+    display: inline-block;
+    background: var(--surface);
+    border: 1px solid var(--teal);
+    color: var(--teal);
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    margin: 2px 3px 2px 0;
+  }
+
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 28px;
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  footer.site-footer {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1024px) {
+    .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid-2 { grid-template-columns: 1fr; }
+    .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .catalog-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.42rem; }
+  }
+  @media print {
+    .top-nav, .toolbar, .btn-top, .btn-sm, .hero-cta, #btn-reset-progress, #btn-reset-rubric { display: none !important; }
+    body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+    section.block, .tracker-card, .sub-card, .act-card { box-shadow: none !important; break-inside: avoid; border-color: #94a3b8 !important; }
+    .hero { background: #0f2942 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .table-wrap { overflow: visible !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top-nav">
+  <div class="nav-brand">
+    <span class="pill">UPSE 2026-2</span>
+    <span>Guía Maestra · Práctica Aplicada en Primeros Auxilios</span>
+  </div>
+  <nav class="nav-links" aria-label="Navegación rápida de secciones">
+    <a href="#sec-catalogo">Catálogo (12)</a>
+    <a href="#sec-checkpoints">5 Checkpoints</a>
+    <a href="#sec-talleres">Talleres &amp; Datasets</a>
+    <a href="#sec-labs">Simuladores &amp; Python</a>
+    <a href="#sec-consultoria">Gerencia &amp; CAMELIT</a>
+    <a href="#sec-investigacion">Scopus/SciELO</a>
+    <a href="#sec-proyecto">Proyecto &amp; Rúbrica</a>
+    <a href="#sec-evaluaciones">Evaluaciones &amp; Quiz</a>
+  </nav>
+  <div class="nav-actions">
+    <a class="btn-top primary" href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">🖥️ Plataforma</a>
+    <a class="btn-top pdf" href="./Material_Didactico_Practica_aplicada_en_primeros.pdf" target="_blank" rel="noopener noreferrer">📄 Libro PDF</a>
+    <button type="button" class="btn-top" id="btn-theme" aria-label="Cambiar tema claro u oscuro">🌙 Oscuro</button>
+    <button type="button" class="btn-top" id="btn-print" aria-label="Imprimir guía">🖨 Imprimir</button>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-kicker">SEGURIDAD INDUSTRIAL Y SALUD OCUPACIONAL · UNIDAD TEMÁTICA #4 · PRIMEROS AUXILIOS</div>
+    <h1>Guía Maestra de Actividades, Tareas, Talleres y Evaluaciones — Práctica Aplicada en Primeros Auxilios Industriales</h1>
+    <p class="hero-sub">
+      Documento integrador 100 % offline que centraliza y trazabiliza todas las evidencias del libro editorial
+      <strong>Práctica Aplicada en Primeros Auxilios Industriales</strong> (15 capítulos · 3 fases · 85 páginas · 18 SVGs · 6 ecuaciones MathML)
+      y la <strong>Plataforma Interactiva Sincronizada</strong> (28 escenas · 13:30 min · voz Charon · 6 pausas de reflexión · 4 simuladores · 12 preguntas Bloom).
+    </p>
+    <div class="hero-meta">
+      <span class="meta-chip">🏛️ UPSE · Período 2026-2</span>
+      <span class="meta-chip">🎓 Ingeniería en Seguridad Industrial (3.º–5.º año)</span>
+      <span class="meta-chip">🧠 Nivel Bloom: Análisis (Teórico-Práctico)</span>
+      <span class="meta-chip">⚖️ Conciliación Evaluativa Única: 100 % Exacto</span>
+      <span class="meta-chip">🔒 Rigor Legal: D.E. 2393 · MDT-2024-196 · IESS C.D. 513 · LOPDP 2021 · COIP</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn-top primary" href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">🚀 Abrir Plataforma Interactiva Sincronizada</a>
+      <a class="btn-top pdf" href="./Material_Didactico_Practica_aplicada_en_primeros.pdf" target="_blank" rel="noopener noreferrer">📘 Abrir Libro Didáctico PDF (85 págs.)</a>
+      <a class="btn-top" href="#sec-proyecto">📊 Ir a Rúbrica Interactiva 5×4</a>
+    </div>
+  </section>
+
+  <!-- TRACKER -->
+  <section class="tracker-card" aria-label="Rastreador de progreso del estudiante">
+    <div class="tracker-top">
+      <div class="tracker-title">📈 Progreso Académico Persistente (<span id="progress-label" aria-live="polite">0 de 12 actividades completadas · 0 %</span>)</div>
+      <button type="button" class="btn-sm ghost" id="btn-reset-progress" aria-label="Reiniciar avance guardado">↺ Reiniciar avance</button>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-role">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi-tile">
+        <div class="kpi-val" id="kpi-done">0 / 12</div>
+        <div class="kpi-lbl">Actividades Completadas</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-val" id="kpi-weight">0 % / 100 %</div>
+        <div class="kpi-lbl">Peso Evaluativo Acumulado</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-val">28 Escenas</div>
+        <div class="kpi-lbl">13:30 min · 6 Pausas 🙋</div>
+      </div>
+      <div class="kpi-tile">
+        <div class="kpi-val" id="kpi-rubric">8.55 / 10.00</div>
+        <div class="kpi-lbl">Simulador Rúbrica 5×4</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 0: CATÁLOGO MAESTRO -->
+  <section class="block" id="sec-catalogo">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 0 · Matriz Trazable PDF + Plataforma</div>
+        <h2>Catálogo Maestro Interactivo (ACT-01 a ACT-12)</h2>
+      </div>
+      <span class="sec-tag">Suma Oficial: 100 % (0 % Diag. + 40 % Form. + 60 % Sum.)</span>
+    </div>
+    <div class="callout ok">
+      <strong>Regla de Conciliación Evaluativa Única (Cap. 2 + Cap. 13):</strong> La calificación final de la Unidad #4 se rige por un <strong>único esquema sin ambigüedad</strong> que suma exactamente <strong>100 %</strong> tanto por Objetivos Bloom (<code>OE1</code> 15 %, <code>OE2</code> 20 %, <code>OE3</code> 20 %, <code>OE4</code> 15 %, <code>OE5</code> 15 %, <code>OE6</code> 15 %) como por Momento Evaluativo (<strong>Diagnóstica 0 % habilitante</strong> + <strong>Formativa 40 %</strong> + <strong>Sumativa 60 %</strong>).
+    </div>
+    <div class="toolbar">
+      <div class="filter-tabs" id="filter-tabs" role="group" aria-label="Filtrar actividades por categoría">
+        <button type="button" class="filter-btn active" data-filter="Todas" aria-pressed="true">Todas (12)</button>
+        <button type="button" class="filter-btn" data-filter="Actividades" aria-pressed="false">Actividades</button>
+        <button type="button" class="filter-btn" data-filter="Tareas" aria-pressed="false">Tareas</button>
+        <button type="button" class="filter-btn" data-filter="Talleres" aria-pressed="false">Talleres</button>
+        <button type="button" class="filter-btn" data-filter="Laboratorios" aria-pressed="false">Laboratorios</button>
+        <button type="button" class="filter-btn" data-filter="Investigación" aria-pressed="false">Investigación</button>
+        <button type="button" class="filter-btn" data-filter="Proyecto Final" aria-pressed="false">Proyecto Final</button>
+        <button type="button" class="filter-btn" data-filter="Evaluaciones" aria-pressed="false">Evaluaciones</button>
+      </div>
+      <input type="search" id="catalog-search" class="search-box" placeholder="Buscar por ID, título, Bloom, entregable, PDF o escena..." aria-label="Buscar en el catálogo de actividades" />
+    </div>
+    <div class="catalog-grid" id="catalog-grid"></div>
+  </section>
+
+  <!-- SECCIÓN 1: PRÁCTICA GUIADA 5 CHECKPOINTS -->
+  <section class="block" id="sec-checkpoints">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 1 · Capítulo 6 (págs. 27–34) · Escena 15 (06:50–07:18)</div>
+        <h2>Actividad Práctica Guiada: Simulación y Auditoría (5 Checkpoints)</h2>
+      </div>
+      <span class="sec-tag">90 min · 7 Pasos · Pacífico Metalpack S.A. (Durán)</span>
+    </div>
+    <p>
+      <strong>Escenario real/ilustrativo (Cap. 6):</strong> Planta manufacturera y exportadora <em>Pacífico Metalpack S.A.</em> (cantón Durán, Guayas), <strong>220 trabajadores</strong> en 2 turnos continuos, nave de troquelado y empaque metálico de <strong>110 m × 60 m</strong>, tortuosidad <code>τ_tort = 1.35</code>, un único DEA en enfermería administrativa a <code>d_ruta = 165 m</code> de la prensa hidráulica #4 (<code>v_desp = 90 m/min = 1.5 m/s</code>). Roles en equipos de 4 estudiantes: <strong>R1 Brigadista Líder (PAS)</strong>, <strong>R2 Brigadista Trauma/DEA</strong>, <strong>R3 Oficial Comunicaciones/LOPDP</strong> y <strong>R4 Auditor Cronometrista</strong>.
+    </p>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Checkpoint / ID DOM</th>
+            <th>Paso y Tiempo</th>
+            <th>Ecuaciones / Norma</th>
+            <th>Tarea Analítica Exacta</th>
+            <th>Resultados Numéricos Verificados (PDF págs. 30–34)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Checkpoint 1</strong><br><code>#cp-1</code></td>
+            <td>Paso 2 (12 min)<br><em>Fase A · Avisar</em></td>
+            <td><strong>Ec. (3):</strong> <code>T_int = t_det + t_act + d_ruta/v_desp + t_eq + t_eval</code></td>
+            <td>Comparar <code>T_int</code> ante caída VoIP (emulando CNT EP 2021) usando radio VHF (<code>t_act = 1.2 min</code>) vs. insistencia en central IP (<code>t_act = 3.5 min</code>), con <code>t_det = 0.8</code>, <code>d_ruta = 165 m</code>, <code>v_desp = 90 m/min</code>, <code>t_eq = 0.6</code>, <code>t_eval = 0.5</code>.</td>
+            <td><code>t_desp = 1.833 min</code> (1 min 50 s)<br><strong>VHF:</strong> <code>T_int,VHF = 4.933 min</code> (4 min 56 s)<br><strong>IP caída:</strong> <code>T_int,IP = 7.233 min</code> (7 min 14 s)<br><strong>Latencia perdida: 2.30 min</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Checkpoint 2</strong><br><code>#cp-2</code></td>
+            <td>Paso 3 (15 min)<br><em>Fase S · XABCDE</em></td>
+            <td><strong>Ec. (2):</strong> <code>V_perd = Q_h·t_ctrl</code> ; <code>f_V = V_perd / (0.070·m_p)</code></td>
+            <td>Evaluar hemorragia arterial en extremidad superior (<code>m_p = 75 kg</code>, <code>Q_h = 350 mL/min</code>) con torniquete en enfermería (<code>t_ctrl = 4.5 min</code>) vs. estación <em>Stop the Bleed</em> junto a prensa (<code>t_ctrl = 1.2 min</code>).</td>
+            <td><code>V_T = 5.25 L (5 250 mL)</code><br><strong>Enfermería:</strong> <code>1 575 mL</code> · <code>f_V = 30.0 %</code> (<strong>Choque Clase III ATLS</strong>)<br><strong>Kit local:</strong> <code>420 mL</code> · <code>f_V = 8.0 %</code> (<strong>Choque Clase I ATLS</strong>)</td>
+          </tr>
+          <tr>
+            <td><strong>Checkpoint 3</strong><br><code>#cp-3</code></td>
+            <td>Paso 4 (18 min)<br><em>PCR · RCP + DEA</em></td>
+            <td><strong>Ec. (1):</strong> <code>S_PCR = max(0, 0.67 − 0.023t_R − 0.011t_D − 0.021t_S)</code><br><strong>Ec. (4):</strong> <code>R_max = v_desp(T_obj − t_det − t_act − t_eq)/(2·τ_tort)</code></td>
+            <td>(a) Calcular <code>S_PCR</code> con <code>t_RCP = 3.5</code>, <code>t_DEA = 7.5</code>, <code>t_SVA = 18.0 min</code>.<br>(b) Calcular <code>R_max</code> para <code>T_obj = 3.0 min</code> (<code>t_det = 0.5</code>, <code>t_act = 0.4</code>, <code>t_eq = 0.5</code>, <code>τ_tort = 1.35</code>).</td>
+            <td><strong>(a)</strong> <code>S_PCR = 0.1290</code> (<strong>12.90 %</strong>)<br><strong>(b)</strong> <code>T_disp = 1.60 min</code> → <code>R_max = 53.33 m</code><br><strong>Dictamen:</strong> Prensa #4 (~122 m rectos / 165 m ruta) <strong>incumple</strong> estándar AHA ≤ 3 min.</td>
+          </tr>
+          <tr>
+            <td><strong>Checkpoint 4</strong><br><code>#cp-4</code></td>
+            <td>Paso 5 (12 min)<br><em>Auditoría LOPDP</em></td>
+            <td><strong>LOPDP (2021):</strong> arts. 10, 25, 26, 37 y 43 · <strong>IESS C.D. 513</strong> · <strong>D.E. 255</strong></td>
+            <td>Auditar envío de foto de herida + cédula a grupo WhatsApp de 45 personas («Operaciones Durán») y redactar el protocolo sustitutivo offline.</td>
+            <td><strong>3 infracciones:</strong> datos sensibles (arts. 25–26), minimización/finalidad (art. 10) y brecha notificable (arts. 37/43; multa SPDP hasta <strong>1 % volumen negocio</strong>).<br><strong>Protocolo:</strong> radio sin identidad + ficha <code>PM-2026-041</code> en sobre sellado + aviso IESS (10 días laborables).</td>
+          </tr>
+          <tr>
+            <td><strong>Checkpoint 5</strong><br><code>#cp-5</code></td>
+            <td>Pasos 6–7 (23 min)<br><em>MIST · START · Mitigación</em></td>
+            <td><strong>Ec. (5):</strong> <code>I_mit = (1 − L_post/L_base)×100 %</code><br><strong>Ec. (6):</strong> <code>ρ_brig = (N_R·τ_R + N_A·τ_A)/(n_b·T_ventana)</code></td>
+            <td>(a) Calcular <code>I_mit</code> al bajar <code>t_ctrl</code> de 4.5 a 1.2 min.<br>(b) Evaluar saturación nocturna: <code>N_R = 2 (τ_R = 12)</code>, <code>N_A = 3 (τ_A = 6)</code>, <code>T_ventana = 15 min</code> con <code>n_b = 2</code>.</td>
+            <td><strong>(a)</strong> <code>I_mit = 73.33 %</code><br><strong>(b)</strong> <code>D = 42 brig.-min</code>; con <code>n_b = 2</code>: <code>ρ_brig,2 = 1.40 (140 %, colapso)</code>.<br><strong>Mínimo:</strong> <code>n_b = 3</code> (<code>ρ = 0.933</code>); <strong>recomendado:</strong> <code>n_b = 4</code> (<code>ρ ≤ 0.80</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Preguntas de Transferencia y Criterios de Aprobación Post-Práctica (Cap. 1.4 y Cap. 6 Paso 7):</strong>
+      <ol style="margin:6px 0 0 0;padding-left:20px;">
+        <li>¿Por qué reducir 2 minutos de latencia interna (<code>t_RCP</code> y <code>t_DEA</code>) impacta más la supervivencia que aumentar presupuesto en botiquines centralizados en enfermería?</li>
+        <li>¿Cómo garantizan los 6 criterios de aprobación del Paso 7 la seguridad legal y clínica? <em>(1) LOTO antes de contacto; (2) conmutación VHF &lt; 30 s; (3) torniquete proximal con hora rotulada; (4) RCP fracción compresión &gt; 80 % y descarga DEA segura; (5) cero imágenes clínicas por WhatsApp; (6) traspaso MIST completo en &lt; 45 s.</em></li>
+        <li>Si la planta enfrenta un apagón eléctrico y caída de red simultánea (escenario CNT EP 2021), ¿qué documentos físicos laminados y canales analógicos aseguran continuidad sin violar la LOPDP (2021)?</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: TALLERES APLICATIVOS Y DATASETS -->
+  <section class="block" id="sec-talleres">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 2 · Capítulo 7 (págs. 35–40) y Capítulo 15 Anexo B (págs. 82–84)</div>
+        <h2>Talleres Aplicativos (3 Problemas Progresivos) y Datasets de Práctica</h2>
+      </div>
+      <span class="sec-tag">Escena 16 (07:19–07:47) · Escena 24 (11:07–11:36)</span>
+    </div>
+    <h3 style="margin-top:0;">A. Tres Problemas Progresivos del Taller Aplicativo (Cap. 7)</h3>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Problema y Nivel</th>
+            <th>Contexto Industrial Ecuatoriano</th>
+            <th>Datos Clave de Entrada</th>
+            <th>Resultados Verificados Paso a Paso (PDF págs. 36–40)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Problema 7.1</strong><br><span class="badge b-form">Nivel Intermedio</span></td>
+            <td><em>Aceros del Guayas Cía. Ltda.</em> (Vía a Daule, Guayaquil) · Nave de soldadura 120 m × 50 m · PCR en soldador de 52 años.</td>
+            <td>Base: <code>d_RCP = 120 m</code>, <code>d_DEA = 360 m</code>, <code>t_det = 0.75</code>, <code>t_act = 1.10</code>.<br>Mejorado: <code>d_RCP = 24 m</code>, <code>d_DEA = 48 m</code>, <code>t_det = 0.50</code>, <code>t_act = 0.45</code>.<br><code>v_desp = 96 m/min</code>, <code>t_SVA = 16.0</code>, <code>τ_tort = 1.40</code>, <code>T_obj = 3.0</code>.</td>
+            <td><strong>Base:</strong> <code>t_RCP = 3.75 min</code>, <code>t_DEA = 6.80 min</code>, <strong><code>S_PCR = 17.30 %</code></strong>.<br><strong>Mejorado:</strong> <code>t_RCP = 1.85 min</code>, <code>t_DEA = 2.65 min</code>, <strong><code>S_PCR = 26.23 %</code></strong> (<code>+8.94 pp</code>; <code>+51.66 %</code> relativo).<br><strong>Cobertura:</strong> <code>R_max = 41.14 m</code> → <strong>2 DEA</strong> en <code>(30,25)</code> y <code>(90,25)</code> (esquina <code>39.05 m ≤ 41.14 m</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Problema 7.2</strong><br><span class="badge b-sum">Nivel Avanzado</span></td>
+            <td><em>Bananera Machala Export S.A.</em> (El Oro) · Amputación parcial / hemorragia arterial femoral con cuchilla de desmane.</td>
+            <td><code>m_p = 72 kg</code>, <code>Q_h = 420 mL/min</code>, <code>t_ctrl,A = 4.20 min</code> vs. <code>t_ctrl,B = 1.15 min</code>.<br>Econ.: <code>λ_acc = 0.18 ev/año</code>, <code>ΔP_sup = 0.47</code>, <code>C_evento = USD 185 000</code>, inversión 12 kits = <code>USD 2 880</code>.</td>
+            <td><code>V_T = 5 040 mL</code>; <code>t_crit,III = 3.60 min</code>; <code>t_crit,IV = 4.80 min</code>.<br><strong>Esc. A:</strong> <code>1 764 mL</code> (<code>35.00 %</code>, Clase III). <strong>Esc. B:</strong> <code>483 mL</code> (<code>9.58 %</code>, Clase I).<br><strong><code>I_mit = 72.62 %</code></strong> · <strong><code>E[C_evit] = USD 15 651.00 / año</code></strong> · Payback: <strong>0.184 años (~2.2 meses)</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Problema 7.3</strong><br><span class="badge b-crit">Nivel Integrador</span></td>
+            <td><em>Mariscos de la Península S.A.</em> (Santa Elena) · Fuga de amoníaco anhidro (NH₃; IDLH = 300 ppm) + caída de VoIP con 12 lesionados.</td>
+            <td><code>T_ventana = 15 min</code>, <code>τ_R = 14 min</code>, <code>τ_A = 7 min</code>.<br>Comparar <code>n_b = 4</code> vs. <code>n_b = 7</code> brigadistas y diseñar despliegue VHF + LOPDP (códigos <code>SE-2026-01</code> a <code>12</code>).</td>
+            <td><strong>Triaje START:</strong> <code>N_R = 3</code>, <code>N_A = 4</code>, <code>N_V = 4</code>, <code>N_N = 1</code> (rescate exclusivo Bomberos con SCBA).<br><code>D = 70 brig.-min</code> → <strong><code>ρ_brig,4 = 1.167 (116.7 %, colapso)</code></strong> vs. <strong><code>ρ_brig,7 = 0.667 (66.7 %, holgura 35 brig.-min)</code></strong>. Mínimo para <code>ρ ≤ 0.85</code>: <code>n_b = 6</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>B. Datasets de Práctica con Valores Exactos de Verificación (Cap. 15 · Anexo B)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>Dataset 1 · 8 Simulacros PCR (Empacadora Guayas–Santa Elena)</h3>
+        <div class="table-wrap" style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>ID</th><th>Área Operativa</th><th>t_RCP</th><th>t_DEA</th><th>t_SVA</th><th>S_PCR (%)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>SIM-01</td><td>Empaque refrigerado</td><td>1.5</td><td>3.2</td><td>11.0</td><td><strong>36.93 %</strong></td></tr>
+              <tr><td>SIM-02</td><td>Recepción materia prima</td><td>2.0</td><td>4.5</td><td>12.5</td><td><strong>31.20 %</strong></td></tr>
+              <tr><td>SIM-03</td><td>Línea pelado/clasificación</td><td>1.2</td><td>2.8</td><td>10.0</td><td><strong>40.16 %</strong></td></tr>
+              <tr><td>SIM-04</td><td>Cuarto de máquinas</td><td>3.5</td><td>6.4</td><td>14.0</td><td><strong style="color:var(--crimson);">22.51 %</strong></td></tr>
+              <tr><td>SIM-05</td><td>Bodega de exportación</td><td>2.8</td><td>5.2</td><td>13.0</td><td><strong>27.54 %</strong></td></tr>
+              <tr><td>SIM-06</td><td>Mantenimiento mecánico</td><td>1.8</td><td>3.6</td><td>11.5</td><td><strong>34.75 %</strong></td></tr>
+              <tr><td>SIM-07</td><td>Cámara congelación (antesala)</td><td>2.4</td><td>4.8</td><td>12.0</td><td><strong>31.00 %</strong></td></tr>
+              <tr><td>SIM-08</td><td>Muelle de carga</td><td>1.6</td><td>3.1</td><td>10.5</td><td><strong>37.86 %</strong></td></tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Media / P90 (verificado)</td>
+                <td>2.10 / 3.01</td>
+                <td>4.20 / 5.56</td>
+                <td>11.81 / 13.30</td>
+                <td>32.74 % / 38.55 %</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <p style="font-size:0.82rem;margin:6px 0 0 0;"><strong>Diagnóstico:</strong> <code>t_DEA</code> media 4.20 min (&gt; 3.0) y <code>P90 = 5.56 min</code> (alerta roja &gt; 5.0 min). Cuellos de botella en SIM-04 y SIM-05.</p>
+      </div>
+
+      <div class="sub-card">
+        <h3>Dataset 2 · 6 Estaciones Lavaojos (ANSI/ISEA Z358.1 · 10 s)</h3>
+        <div class="table-wrap" style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>Estación</th><th>Área de Riesgo</th><th>v (m/s)</th><th>τ</th><th>R_máx (m)</th><th>d_real (m)</th><th>t_ef (s)</th><th>Dictamen</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>EST-01</td><td>Dosificación cloro/metabisulfito</td><td>1.4</td><td>1.10</td><td>12.73</td><td>11.5</td><td>9.04 s</td><td><span class="badge b-sum">CUMPLE</span></td></tr>
+              <tr><td>EST-02</td><td>Sala compresores NH₃</td><td>1.3</td><td>1.35</td><td>9.63</td><td>14.2</td><td>14.75 s</td><td><span class="badge b-crit">NO CUMPLE</span></td></tr>
+              <tr><td>EST-03</td><td>Taller metalmecánico/soldadura</td><td>1.5</td><td>1.20</td><td>12.50</td><td>12.0</td><td>9.60 s</td><td><span class="badge b-sum">CUMPLE</span></td></tr>
+              <tr><td>EST-04</td><td>Bodega insumos químicos</td><td>1.4</td><td>1.45</td><td>9.66</td><td>15.8</td><td>16.36 s</td><td><span class="badge b-crit">NO CUMPLE</span></td></tr>
+              <tr><td>EST-05</td><td>Línea lavado alcalino CIP</td><td>1.3</td><td>1.15</td><td>11.30</td><td>10.4</td><td>9.20 s</td><td><span class="badge b-sum">CUMPLE</span></td></tr>
+              <tr><td>EST-06</td><td>Mantenimiento eléctrico/baterías</td><td>1.2</td><td>1.30</td><td>9.23</td><td>11.6</td><td>12.57 s</td><td><span class="badge b-crit">NO CUMPLE</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.82rem;margin:6px 0 0 0;"><strong>Hallazgo crítico:</strong> 3 de 6 estaciones (<strong>50 %</strong>) incumplen por 2.57 a 6.36 s al incorporar <code>τ</code> (1.30–1.45) y velocidad reducida, pese a tener <code>d_real &lt; 16.76 m</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: LABORATORIOS Y SOFTWARE TÉCNICO -->
+  <section class="block" id="sec-labs">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 3 · Plataforma #view-labs (Escenas 9–14) y Cap. 8 (págs. 41–47)</div>
+        <h2>Laboratorios Interactivos en Vivo y Software Técnico Reproducible</h2>
+      </div>
+      <span class="sec-tag">4 Simuladores (12 Presets) + Python 3 + Bash LOPDP</span>
+    </div>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>A. Los 4 Simuladores en Vivo (<code>#view-labs</code> · Plataforma HTML)</h3>
+        <ul>
+          <li>
+            <strong>Simulador 1 — Supervivencia PCR Industrial (<code>#lab-larsen</code> · Ec. 1):</strong> Escenas 9–10 (<code>03:55–04:55</code> · 🙋 Pausa en Escena 10).<br>
+            <span class="preset-pill">Preset: EAPSA Actual</span>
+            <span class="preset-pill">Preset: EAPSA Rediseño DEA</span>
+            <span class="preset-pill">Preset: Estrés Turno Nocturno</span>
+          </li>
+          <li>
+            <strong>Simulador 2 — Cinética de Hemorragia y Torniquete (<code>#lab-hemorragia</code> · Ec. 2):</strong> Escena 11 (<code>04:56–05:25</code>).<br>
+            <span class="preset-pill">Preset: EAPSA Sin Torniquete</span>
+            <span class="preset-pill">Preset: Torniquete CAT en Puesto</span>
+            <span class="preset-pill">Preset: Femoral Crítica El Oro</span>
+          </li>
+          <li>
+            <strong>Simulador 3 — Cobertura Espacial DEA y Lavaojos (<code>#lab-cobertura</code> · Ec. 3 y 4):</strong> Escena 12 (<code>05:26–05:55</code>).<br>
+            <span class="preset-pill">Preset: Nave EAPSA</span>
+            <span class="preset-pill">Preset: Planta Alta Tortuosidad</span>
+            <span class="preset-pill">Preset: Pasillos Despejados</span>
+          </li>
+          <li>
+            <strong>Simulador 4 — Triaje START y Saturación ρ_brig (<code>#lab-start</code> · Ec. 6 + Monte Carlo):</strong> Escenas 13–14 (<code>05:55–06:50</code> · 🙋 Pausa en Escena 14).<br>
+            <span class="preset-pill">Preset: Camaronera 4 Brig.</span>
+            <span class="preset-pill">Preset: Brigada Reforzada (7)</span>
+            <span class="preset-pill">Preset: Fuga Masiva NH3</span>
+          </li>
+        </ul>
+        <a class="btn-sm" href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">🧪 Abrir Simuladores en la Plataforma</a>
+      </div>
+
+      <div class="sub-card">
+        <h3>B. Software Técnico Reproducible y Resiliencia OT/LOPDP (Cap. 8)</h3>
+        <h4>1. Simulación Monte Carlo en Python 3 (sin librerías externas)</h4>
+        <ul>
+          <li><strong>Script exacto:</strong> <code>simulador_brigada_upse.py</code> (<code>N = 10 000</code>, <code>semilla = 2026</code>, <code>EE_MC ≤ ±0.50 pp</code>).</li>
+          <li><strong>Resultados Base → Optimizado (PDF pág. 44):</strong>
+            <code>t_DEA</code> Media/P90: <code>7.12/7.96</code> → <strong><code>2.79/3.05 min</code></strong>;
+            <code>S_PCR</code> Media/P05: <code>15.95 %/0.00 %</code> → <strong><code>26.05 %/10.63 %</code></strong>;
+            <code>P(t_DEA ≤ 3.0 min)</code>: <code>0.0 %</code> → <strong><code>85.3 %</code></strong>;
+            <code>P(Choque III/IV)</code>: <code>78.4 %</code> → <strong><code>0.0 %</code></strong>.
+          </li>
+        </ul>
+        <h4>2. Auditoría Local y Respaldo Cifrado (<code>auditoria_resiliencia_medica.sh</code>)</h4>
+        <ul>
+          <li><strong>Nmap:</strong> inventario de puertos TCP en VLAN enfermería (<code>10.40.20.0/28</code>); bloquear SMB 445 / RDP 3389 / Telnet 23 (LOPDP art. 37).</li>
+          <li><strong>Wireshark / tshark:</strong> verificar ausencia de HTTP plano (puerto 80) y exigir TLS 1.2/1.3 (LOPDP art. 25).</li>
+          <li><strong>Lynis:</strong> endurecimiento servidor Linux médico (objetivo <code>Hardening index ≥ 75/100</code>).</li>
+          <li><strong>Wazuh SIEM:</strong> monitoreo FIM en <code>/srv/historias_clinicas</code> (alertas nivel ≥ 7 / 10+; reloj de 5 días para SPDP, art. 43).</li>
+          <li><strong>Restic:</strong> respaldo incremental cifrado AES-256 offline regla <strong>3-2-1-1-0</strong> + <code>restic check --read-data-subset=10%</code> + <code>umount</code> físico.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: TAREAS GERENCIALES Y CONSULTORÍA SENIOR -->
+  <section class="block" id="sec-consultoria">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 4 · Cap. 9 (págs. 48–52) y Cap. 10 (págs. 53–56)</div>
+        <h2>Tareas Gerenciales, Análisis de Estrés y Consultoría Senior (CAMELIT S.A.)</h2>
+      </div>
+      <span class="sec-tag">Escena 18 (08:17–08:46 · 🙋 Pausa) · Escena 19 (08:47–09:16)</span>
+    </div>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>Tarea Cap. 9 · Sensibilidad, Estrés y Memorando Ejecutivo</h3>
+        <p style="font-size:0.85rem;margin-top:0;">
+          <strong>Línea base univariada:</strong> <code>S_PCR,base = 20.45 %</code> (<code>t_RCP = 3.0</code>, <code>t_DEA = 5.5</code>, <code>t_SVA = 16.0</code>); <code>R_max,base = 51.92 m</code> (<code>τ_tort = 1.30</code>); <code>f_V,base = 17.14 %</code>. Amplitudes Tornado: <code>t_SVA</code> 29.40 pp, <code>t_RCP</code> 11.50 pp, <code>t_DEA</code> 8.80 pp, <code>τ_tort</code> 23.86 m (−38.9 % radio), <code>Q_h</code> 16.67 pp.
+        </p>
+        <h4>3 Escenarios de Estrés Operativo (PDF pág. 50)</h4>
+        <ul>
+          <li><strong>Estrés 1 (Turno nocturno, <code>n_b = 2</code>):</strong> <code>t_RCP = 5.5</code>, <code>t_DEA = 9.0</code>, <code>t_SVA = 18.0</code> → <strong><code>S_PCR = 6.65 %</code></strong> y <strong><code>ρ_brig = 1.20 (120 %)</code></strong>.</li>
+          <li><strong>Estrés 2 (Congestión vial <code>t_SVA = 24.0 min</code>):</strong> <strong><code>S_PCR = 3.65 %</code></strong> (base) y solo <strong><code>8.15 %</code></strong> aun con respuesta interna óptima (<code>2.0/3.5</code>).</li>
+          <li><strong>Estrés 3 (Apagón + falla VoIP):</strong> <code>v = 54 m/min</code>, <code>τ = 1.60</code> (ruta <code>203.08 m</code>), <code>t_act = 3.0 min</code> → <strong><code>T_int = 8.76 min</code></strong>.</li>
+        </ul>
+        <h4>Memorando Ejecutivo para Gerencia General (PDF págs. 51–52)</h4>
+        <ul>
+          <li><strong>CAPEX Año 0: USD 12 500</strong> (3 DEA USD 6 900 + 8 kits STB USD 1 920 + 6 radios VHF/iluminación USD 2 400 + Linux/Wazuh/Restic USD 1 280).</li>
+          <li><strong>OPEX anual: USD 3 500/año</strong> (recertificación 18 brig. USD 1 800 + consumibles USD 750 + simulacros/auditoría USD 950).</li>
+          <li><strong>Retorno <code>E[C_evit]</code>: USD 17 598/año</strong> (PCR USD 2 352 + Hemorragia USD 15 246); beneficio neto <strong>USD 14 098/año</strong>.</li>
+          <li><strong>Viabilidad (5 años, r = 10 %):</strong> Payback <strong>0.89 años (10.6 meses)</strong> · <strong>VAN = +USD 40 942</strong> · <strong>B/C desc. = 2.59</strong>.</li>
+          <li><strong>Estrés financiero (−30 % frecuencia):</strong> <code>E[C_evit] = USD 12 318.60/año</code> · Payback <strong>1.42 años</strong> · <strong>B/C desc. = 1.81 &gt; 1.0</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>Tarea Cap. 10 · Consultoría Senior en CAMELIT S.A.</h3>
+        <p style="font-size:0.85rem;margin-top:0;">
+          <strong>Contexto:</strong> Consorcio de <strong>480 trabajadores en 3 naves</strong> (Nave 1 Agroindustrial 210, Nave 2 Metalmecánica 130, Nave 3 Frigorífico NH₃ 140), <strong>35 % rotación estacional</strong>, fallas IP/VoIP y triple exposición legal (observación IESS C.D. 513 + filtración WhatsApp LOPDP + advertencia COIP arts. 145/152).
+        </p>
+        <div class="table-wrap" style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>Alternativa</th><th>CAPEX / OPEX</th><th>Desempeño</th><th>Puntaje (/10)</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Alt. A</strong> · Mínima reactiva</td>
+                <td>USD 6 200 / 2 100</td>
+                <td><code>S_PCR ≈ 14.2 %</code>; <code>ρ_noche = 1.35</code></td>
+                <td>4.50</td>
+              </tr>
+              <tr>
+                <td><strong>Alt. B · Balanceada (Elegida)</strong></td>
+                <td><strong>USD 24 800 / 6 400</strong></td>
+                <td>4 DEA (<code>R_max ≤ 45 m</code>), 15 STB, 32 brig. fijos (piso 21), VHF, Lynis ≥ 75, Wazuh, Restic · <strong><code>S_PCR ≈ 26.8 %</code></strong>, <code>ρ = 0.68</code></td>
+                <td><strong style="color:var(--emerald);">8.70 ★</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Alt. C</strong> · Automatizada + SOC</td>
+                <td>USD 78 500 / 28 400</td>
+                <td>Ambulancia 24/7 + LoRaWAN · <code>S_PCR ≈ 34.5 %</code></td>
+                <td>7.98</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h4>Hoja de Ruta Táctica 30–90–180 Días (Alternativa B)</h4>
+        <ul>
+          <li><strong>Días 1–30 (Contención):</strong> línea base cronometrada (<code>t_det + t_act</code>, <code>τ_tort</code>), 15 kits STB operativos, VHF en 100 % turnos, directiva cero-WhatsApp LOPDP y descargos IESS.</li>
+          <li><strong>Días 31–90 (Despliegue):</strong> 4 DEA (<code>R_max ≤ 45 m</code>), 32 brigadistas certificados (<code>n_b ≥ 7/turno</code>), Lynis ≥ 75, Wazuh + Restic offline y 1.er simulacro diurno (<code>t_DEA ≤ 3.0 min</code>).</li>
+          <li><strong>Días 91–180 (Estrés y Cierre):</strong> simulacro nocturno no anunciado (fuga NH₃ + caída VoIP) con <code>P90(t_DEA) ≤ 3.0 min</code> y <code>ρ_brig ≤ 0.80</code>, prueba de restauración Restic y acta de cierre IESS.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 5: PROPUESTA DE INVESTIGACIÓN APLICADA -->
+  <section class="block" id="sec-investigacion">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 5 · Capítulo 11 (págs. 57–63) · Escena 20 (09:17–09:47)</div>
+        <h2>Propuesta de Investigación Aplicada (Tesis UPSE / Artículo Scopus–SciELO)</h2>
+      </div>
+      <span class="sec-tag">24 Semanas · Diseño Cuasi-Experimental Pre–Post + Monte Carlo</span>
+    </div>
+    <p>
+      <strong>Título tentativo (Cap. 11.1):</strong> <em>«Efecto de un protocolo de intervención rápida XABCDE y optimización espacial de estaciones DEA-trauma sobre la latencia de respuesta y la supervivencia estimada en plantas agroindustriales y manufactureras del litoral ecuatoriano: un estudio cuasi-experimental con simulación in situ y modelado estocástico de Monte Carlo.»</em>
+    </p>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Componente Metodológico</th><th>Especificación Técnica Exacta (PDF Cap. 11, págs. 58–63)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Planteamiento PICO / PECO</strong></td>
+            <td><strong>P:</strong> Brigadistas y supervisores de plantas agroindustriales y PYMES de Santa Elena y Guayas. <strong>I/E:</strong> Protocolo XABCDE cronometrado, reubicación espacial DEA/hemorragia según <code>R_max</code> y simulacros con debriefing PEARLS (PECO: <code>τ &gt; 1.30</code>, ruido &gt; 85 dBA, turno nocturno). <strong>C:</strong> Línea base pre-intervención. <strong>O:</strong> Reducción de latencias (<code>t_RCP</code>, <code>t_DEA</code>, <code>t_hem</code>), ganancia en <code>S_PCR</code> y reducción de carga cognitiva NASA-TLX.</td>
+          </tr>
+          <tr>
+            <td><strong>Diseño y Tamaño Muestral</strong></td>
+            <td>Cuasi-experimental longitudinal pre-test / post-test con simulación in situ + Monte Carlo (<strong>10 000 iteraciones</strong>; distribuciones log-normal, Weibull y Triangular/Pert).<br><strong>Muestra pareada (<code>α = 0.05</code>, 80 % potencia, <code>σ_d = 45 s</code>, <code>Δ = 30 s</code>):</strong> <code>n = 17.64 ≈ 18 pares</code> → <strong>22 brigadistas</strong> con ajuste de 15 % atrición. Dos grupos independientes: <code>36/grupo</code> (43 ajustado). Proporciones (<code>0.45 → 0.75</code>): <code>41/grupo</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Instrumentos Validados</strong></td>
+            <td>Cronómetro digital calibrado + maniquí instrumentado <strong>QCPR</strong>; bitácora de eventos del DEA entrenador; lista de cotejo cronometrada <strong>Stop the Bleed / PHTLS</strong> y <strong>XABCDE</strong>; cuestionario validado <strong>NASA-TLX</strong> (Hart &amp; Staveland, 1988); debriefing <strong>PEARLS</strong> (Eppich &amp; Cheng, 2015).</td>
+          </tr>
+          <tr>
+            <td><strong>Plan Estadístico Reproducible</strong></td>
+            <td>Software <strong>R o Python/SciPy</strong>: prueba de normalidad <strong>Shapiro-Wilk</strong>; contraste <strong>t de Student pareada</strong> (normal) o <strong>Wilcoxon</strong> (asimétrica); tamaño del efecto <strong>d de Cohen</strong> (0.20 pequeño, 0.50 mediano, ≥ 0.80 grande); <strong>regresión logística binaria</strong> (OR, IC 95 % para logro <code>t_DEA ≤ 180 s</code> y <code>t_hem ≤ 120 s</code>); bondad de ajuste <strong>Kolmogorov-Smirnov / Anderson-Darling</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Ética, LOPDP y Publicación</strong></td>
+            <td>Aprobación previa de <strong>CEISH acreditado por el MSP</strong>; consentimiento informado escrito, voluntario y no punitivo; seudonimización estricta bajo <strong>LOPDP (R.O.S. 459, 2021)</strong>; custodia cifrada offline. Redacción IMRaD bajo guías <strong>TREND / STROBE</strong> para tesis UPSE o revistas <strong>Scopus Q2/Q3 / SciELO</strong> (cronograma 24 semanas).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 6: PROYECTO FINAL INTEGRADOR Y RÚBRICA 5x4 -->
+  <section class="block" id="sec-proyecto">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 6 · Capítulo 12 (págs. 64–69) · Escena 21 (09:48–10:13)</div>
+        <h2>Proyecto Final Integrador (6 Semanas · E1–E5) y Rúbrica Analítica 5×4 Interactiva</h2>
+      </div>
+      <span class="sec-tag">Peso en la Unidad: 25 % · Entregables E1–E5 = 100 %</span>
+    </div>
+    <p>
+      <strong>Encargo profesional (Cap. 12.1):</strong> Equipos de 2 a 3 estudiantes diseñan, cuantifican y validan un <strong>Plan de Intervención Rápida en Primeros Auxilios Industriales y Continuidad de Emergencias (PIR-PAI)</strong> para una planta agroindustrial, empacadora de exportación o PYME manufacturera de Santa Elena o Guayas. <em>Nota de trazabilidad:</em> rige la ponderación oficial de la <strong>Sección 12.3 (pág. 65: 15/25/20/25/15 = 100 %)</strong> sobre la vista ilustrativa del Gantt (Fig. 12).
+    </p>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Código</th><th>Semana</th><th>Entregable Técnico</th><th>Evidencia Verificable y Formato</th><th>Ponderación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>E1</strong></td><td>Sem. 1–2</td><td>Diagnóstico de vulnerabilidad y mapeo espacial</td><td>Caracterización de planta, matriz de riesgos críticos, plano acotado con tortuosidad y checklist inicial 16 ítems (PDF + CAD/vector).</td><td><strong>15 %</strong></td></tr>
+          <tr><td><strong>E2</strong></td><td>Sem. 3</td><td>Protocolo operativo XABCDE, RCP-DEA y latencia</td><td>Manual operativo por turnos, matriz de roles, tarjetas imprimibles de piso de planta y enlace ECU 911 (PDF + cartillas).</td><td><strong>25 %</strong></td></tr>
+          <tr><td><strong>E3</strong></td><td>Sem. 4</td><td>Ingeniería de estaciones, lavaojos y dotación Clase B</td><td>Rediseño con <code>R_máx</code> ANSI/ISEA Z358.1, botiquines Clase B Z308.1-2021, checklist y presupuesto CAPEX/OPEX (<code>.xlsx/.pdf</code>).</td><td><strong>20 %</strong></td></tr>
+          <tr><td><strong>E4</strong></td><td>Sem. 5</td><td>Validación por simulacro, auditoría y análisis cuantitativo</td><td>Registros pre/post, checklist 16 ítems, <code>S_PCR</code> e <code>I_mit</code> verificados, debriefing PEARLS + dataset + video 3–5 min.</td><td><strong>25 %</strong></td></tr>
+          <tr><td><strong>E5</strong></td><td>Sem. 6</td><td>Plan de continuidad offline-LOPDP y sustentación ejecutiva</td><td>Contingencia eléctrica/OT, ficha clínica seudonimizada LOPDP 2021, flujo IESS C.D. 513 y defensa síncrona (10 min expo + 5 min preguntas).</td><td><strong>15 %</strong></td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4">TOTAL PROYECTO FINAL INTEGRADOR (E1–E5)</td><td>100 %</td></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <h3 style="margin-top:20px;">Simulador Interactivo de Rúbrica Analítica 5×4 (sobre 10.00 puntos)</h3>
+    <p style="font-size:0.84rem;color:var(--text-muted);margin-top:0;">
+      Consolida fielmente los descriptores del Cap. 12.5 (págs. 67–68) en <strong>5 criterios ponderados al 100 %</strong> (integrando Cumplimiento Normativo/LOPDP/Offline [15 %] y Comunicación APA 7/Defensa [10 %] en el Criterio 5 [25 %]). Tu autoevaluación se guarda automáticamente en <code>localStorage</code>.
+    </p>
+    <div class="rubric-bar">
+      <div>
+        <div style="font-size:0.8rem;font-weight:700;color:var(--text-muted);">Calificación Ponderada Estimada (Proyecto PIR-PAI)</div>
+        <div class="rubric-score" id="rubric-total" aria-live="polite">8.55 / 10.00 · Competente</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="badge b-sum">Sobresaliente ≥ 9.0</span>
+        <span class="badge b-form">Competente ≥ 7.5</span>
+        <span class="badge b-diag">En desarrollo ≥ 6.0</span>
+        <span class="badge b-crit">Insuficiente &lt; 6.0</span>
+        <button type="button" class="btn-sm ghost" id="btn-reset-rubric">↺ Restablecer</button>
+      </div>
+    </div>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Criterio (Peso)</th>
+            <th>Sobresaliente (10.0 · 90–100 %)</th>
+            <th>Competente (8.2 · 75–89 %)</th>
+            <th>En desarrollo (6.7 · 60–74 %)</th>
+            <th>Insuficiente (4.0 · &lt;60 %)</th>
+            <th>Nivel Seleccionado</th>
+          </tr>
+        </thead>
+        <tbody id="rubric-tbody"></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">SUMA DE PONDERACIONES DE LA RÚBRICA 5×4</td>
+            <td id="rubric-weight-sum">100 %</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 7: SISTEMA DE EVALUACIONES, 8 KPIs Y MAPA DEL QUIZ BLOOM -->
+  <section class="block" id="sec-evaluaciones">
+    <div class="sec-header">
+      <div>
+        <div class="sec-kicker">Sección 7 · Cap. 2 (pág. 10), Cap. 13 (págs. 70–73) y Plataforma #view-quiz</div>
+        <h2>Sistema de Evaluaciones Conciliado, Tablero de 8 KPIs y Mapa del Quiz (P1–P12)</h2>
+      </div>
+      <span class="sec-tag">Escenas 22, 25–27 · 100 % Coherencia Bloom + Cap. 13</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="sub-card">
+        <h3>A. Conciliación Oficial: Objetivos Bloom (Cap. 2) × Momentos (Cap. 13)</h3>
+        <div class="table-wrap" style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>Objetivo Bloom (Cap. 2)</th><th>Actividades Asociadas</th><th>Peso Oficial</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>OE1</strong> · Analizar marco normativo y resiliencia</td><td>ACT-01 (0 % Diag.), ACT-08 (10 % Sum.), ACT-09 Quiz (5 % Sum.)</td><td><strong>15 %</strong></td></tr>
+              <tr><td><strong>OE2</strong> · Diferenciar fisiopatología y XABCDE/DEA</td><td>ACT-02 (10 % Form.), ACT-09 Quiz (5 % Sum.), ACT-11 Proy. (5 % Sum.)</td><td><strong>20 %</strong></td></tr>
+              <tr><td><strong>OE3</strong> · Examinar modelado matemático (6 ec.)</td><td>ACT-03 (10 % Form.), ACT-04 Labs (5 % Form.), ACT-09 Quiz (5 % Sum.)</td><td><strong>20 %</strong></td></tr>
+              <tr><td><strong>OE4</strong> · Contrastar caso base y simulación Monte Carlo</td><td>ACT-05 Python (5 % Form.), ACT-06 Cap. 9 (5 % Form.), ACT-11 Proy. (5 % Sum.)</td><td><strong>15 %</strong></td></tr>
+              <tr><td><strong>OE5</strong> · Descomponer crisis multivíctima y consultoría</td><td>ACT-07 CAMELIT (5 % Form.), ACT-11 Proy. (10 % Sum.)</td><td><strong>15 %</strong></td></tr>
+              <tr><td><strong>OE6</strong> · Diagnosticar brechas, KPIs e investigación</td><td>ACT-10 Scopus (5 % Sum.), ACT-11 Proy. (5 % Sum.), ACT-12 KPIs (5 % Sum.)</td><td><strong>15 %</strong></td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="2">TOTAL ACREDITACIÓN (Diagnóstica 0 % + Formativa 40 % + Sumativa 60 %)</td><td>100 %</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <div class="callout" style="margin-bottom:0;">
+          <strong>Mapa de Pausas de Reflexión en Plataforma Sincronizada (<code>🙋 Pausa Preguntas: ON</code>):</strong>
+          28 escenas totales (<code>13:30</code>, 810.28 s, voz Charon) con <strong>6 pausas automáticas</strong>:
+          Escena 3 (<code>01:02–01:30</code>), Escena 6 (<code>02:27–02:54</code>), Escena 10 (<code>04:23–04:55</code>), Escena 14 (<code>06:24–06:50</code>), Escena 18 (<code>08:17–08:46</code>) y Escena 26 (<code>12:00–12:30</code>).
+        </div>
+      </div>
+
+      <div class="sub-card">
+        <h3>B. Tablero de 8 KPIs Calibrados de Desempeño SST (Cap. 13.2)</h3>
+        <div class="table-wrap" style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>KPI</th><th>Indicador</th><th>Meta</th><th>Alerta Roja</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>KPI-01</strong></td><td>Tiempo medio a inicio de RCP (<code>t̄_RCP</code>)</td><td><strong>≤ 90 s (1.5 min)</strong></td><td>&gt; 180 s (3.0 min)</td></tr>
+              <tr><td><strong>KPI-02</strong></td><td>Tiempo medio a 1.ª descarga DEA (<code>t̄_DEA</code>)</td><td><strong>≤ 180 s (3.0 min)</strong></td><td>&gt; 300 s (5.0 min)</td></tr>
+              <tr><td><strong>KPI-03</strong></td><td>Tiempo a control de hemorragia masiva (<code>t̄_hem</code>)</td><td><strong>≤ 120 s (2.0 min)</strong></td><td>&gt; 240 s (4.0 min)</td></tr>
+              <tr><td><strong>KPI-04</strong></td><td>Disponibilidad botiquines Clase B, DEA y lavaojos</td><td><strong>≥ 98 %</strong></td><td>&lt; 90 %</td></tr>
+              <tr><td><strong>KPI-05</strong></td><td>Cobertura brigadistas certificados por turno</td><td><strong>≥ 10 % (≥ 2 PYME)</strong></td><td>&lt; 5 % o sin brig.</td></tr>
+              <tr><td><strong>KPI-06</strong></td><td>Cumplimiento técnico en simulacros XABCDE</td><td><strong>≥ 85 %</strong></td><td>&lt; 70 %</td></tr>
+              <tr><td><strong>KPI-07</strong></td><td>Cumplimiento LOPDP 2021 y respaldo offline</td><td><strong>100 %</strong></td><td>&lt; 95 %</td></tr>
+              <tr><td><strong>KPI-08</strong></td><td>Tasa de reducción de severidad / días perdidos (<code>I_mit</code>)</td><td><strong>≥ 30 % vs. base</strong></td><td>≤ 5 % o alza</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.8rem;margin:6px 0 0 0;color:var(--text-muted);">
+          Los KPIs temporales (01–03) se reportan siempre con <strong>P90 estratificado por turno</strong> y cierre vía debriefing <strong>PEARLS / Plus-Delta</strong> (ISO 45001 Cl. 10.2).
+        </p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px;">C. Mapa Analítico del Banco de Quiz Interactivo (<code>#view-quiz</code> · 12 Preguntas P1–P12)</h3>
+    <div class="table-wrap" style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr><th>Ítem</th><th>Cap. PDF</th><th>Constructo / Norma / Ecuación Evaluada</th><th>Competencia Bloom (Nivel Análisis)</th><th>Respuesta Verificada en Plataforma</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>P1</strong></td><td>Cap. 4–5</td><td>Ec. (1) Larsen et al. (1993) · Supervivencia PCR</td><td>Contrastar ganancia neta <code>ΔS_PCR</code> tras rediseño</td><td>Aumenta de <code>29.45 %</code> a <code>36.75 %</code> (<strong>+7.30 pp</strong>)</td></tr>
+          <tr><td><strong>P2</strong></td><td>Cap. 4, 15</td><td>Ec. (4) <code>R_máx</code> · ANSI/ISEA Z358.1 (10 s)</td><td>Diagnosticar cumplimiento espacial con tortuosidad <code>τ = 1.35</code></td><td>No cumple: <code>R_máx = 10.00 m</code> y <code>t_ef = 13.50 s (&gt; 10 s)</code></td></tr>
+          <tr><td><strong>P3</strong></td><td>Cap. 3–4</td><td>Ec. (2) Pérdida volémica · Escala ATLS</td><td>Examinar fracción de volemia perdida y clase de choque</td><td><code>1 750 mL</code> (<code>35.71 %</code>) → <strong>Choque Clase III</strong></td></tr>
+          <tr><td><strong>P4</strong></td><td>Cap. 4, 6</td><td>Ec. (3) Cadena de latencia <code>T_tot</code></td><td>Descomponer latencia DEA e identificar mayor retorno</td><td><code>T_tot = 200 s</code>; <code>t_desp</code> = <code>47.5 %</code> → reubicar DEA</td></tr>
+          <tr><td><strong>P5</strong></td><td>Cap. 4, 13</td><td>Ec. (5) Índice <code>I_mit</code> · KPI-08</td><td>Evaluar mitigación de días perdidos frente a meta</td><td><code>I_mit = 35.0 %</code> (supera meta <code>≥ 30 %</code>)</td></tr>
+          <tr><td><strong>P6</strong></td><td>Cap. 11</td><td>Cálculo muestral pareado + atrición 15 %</td><td>Examinar potencia estadística pre-post (<code>α=0.05</code>, 80 %)</td><td><strong>38 brigadistas pareados</strong> (<code>32 / 0.85</code>)</td></tr>
+          <tr><td><strong>P7</strong></td><td>Cap. 13</td><td>KPI-05 cobertura por turno + ausentismo 15 %</td><td>Diagnosticar dotación nominal mínima nocturna</td><td><strong>11 brigadistas</strong> (<code>9 / 0.85 = 10.59 → 11</code>)</td></tr>
+          <tr><td><strong>P8</strong></td><td>Cap. 3, 6</td><td>PAS + XABCDE (NAEMT PHTLS / Stop the Bleed)</td><td>Diferenciar prioridad clínica ante hemorragia pulsátil</td><td>Seguridad/LOTO → <strong>X (torniquete)</strong> → A-B-C-D-E</td></tr>
+          <tr><td><strong>P9</strong></td><td>Cap. 3, 6</td><td>Guías AHA 2020 · RCP de alta calidad QCPR</td><td>Diagnosticar fallas mecánicas que reducen perfusión</td><td>Profundidad <code>&lt; 5 cm</code>, ritmo <code>&gt; 120/min</code>, pausas <code>&gt; 10 s</code></td></tr>
+          <tr><td><strong>P10</strong></td><td>Cap. 1, 6</td><td>LOPDP (2021) + IESS C.D. 513 + Código Trabajo</td><td>Analizar infracciones concurrentes por WhatsApp y omisión IESS</td><td>Vulneración datos sensibles LOPDP + omisión aviso IESS</td></tr>
+          <tr><td><strong>P11</strong></td><td>Cap. 1, 8</td><td>Resiliencia OT/IT · NotPetya · NIST SP 800-82</td><td>Descomponer arquitectura de continuidad offline</td><td>Radios VHF/UHF, cartillas XABCDE, directorios ECU 911, fichas físicas</td></tr>
+          <tr><td><strong>P12</strong></td><td>Cap. 13</td><td>Debriefing PEARLS + NASA-TLX + ISO 45001</td><td>Diagnosticar enfoque no punitivo de mejora continua</td><td>PEARLS no punitivo para separar señalización vs. entrenamiento</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;">
+      <a class="btn-sm" href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">🎯 Resolver Quiz de 12 Preguntas en la Plataforma</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <strong>UPSE · Período Académico 2026-2</strong> · Seguridad Industrial y Salud Ocupacional · Unidad Temática #4 · Práctica Aplicada en Primeros Auxilios Industriales<br>
+    Guía Maestra Interactiva 100 % Offline · Cruzada con
+    <a href="./Material_Didactico_Practica_aplicada_en_primeros.pdf" target="_blank" rel="noopener noreferrer">Material_Didactico_Practica_aplicada_en_primeros.pdf</a>
+    y
+    <a href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">Plataforma_Interactiva_Practica_aplicada_en_primeros1.html</a>.
+  </footer>
+</main>
+
+<script>
+(function () {
+  const STORAGE_KEY = 'guia_act_practica_aplicada_en_primeros_v1';
+
+  const CATALOG = [
+    {
+      id: 'ACT-01',
+      cat: 'Actividades',
+      title: 'Diagnóstico Normativo SST, Casos Críticos y Glosario Bilingüe',
+      desc: 'Análisis de casos nacionales/internacionales (CNT EP 2021, Stuxnet, NotPetya, Colonial Pipeline), jerarquía legal ecuatoriana y dominio del glosario técnico de 24 términos.',
+      bloom: 'OE1 · Analizar marco normativo y resiliencia',
+      moment: 'Diagnóstica',
+      weight: 0,
+      deliverable: 'Matriz jurídico-operativa inicial + exploración del Glosario bilingüe (24 términos)',
+      pdfRef: 'Cap. 1 (pp. 3–7), Cap. 3 (pp. 12–15), Cap. 15 Anexo A (pp. 80–82)',
+      platRef: 'Escenas 1–4 (00:00–01:55 · 🙋 Pausa E3) · #view-cap1, #glossary-box'
+    },
+    {
+      id: 'ACT-02',
+      cat: 'Actividades',
+      title: 'Práctica Guiada Cronometrada PAS–XABCDE (5 Checkpoints)',
+      desc: 'Simulación de 90 minutos en 7 pasos sobre Pacífico Metalpack S.A. (Durán): LOTO, caída VoIP/VHF, torniquete CAT, PCR/DEA, auditoría LOPDP, MIST y saturación nocturna.',
+      bloom: 'OE2 · Diferenciar fisiopatología y aplicar PAS–XABCDE/DEA',
+      moment: 'Formativa',
+      weight: 10,
+      deliverable: 'Expediente completo de auditoría (5 Checkpoints verificados + guion MIST)',
+      pdfRef: 'Cap. 6 (pp. 27–34 · CP1–CP5)',
+      platRef: 'Escena 15 (06:50–07:18) · #view-cap6, #cp-1 a #cp-5'
+    },
+    {
+      id: 'ACT-03',
+      cat: 'Talleres',
+      title: 'Taller Aplicativo: 3 Problemas Progresivos + Datasets Anexo B',
+      desc: 'Resolución operación por operación de Aceros del Guayas (PCR), Bananera Machala (hemorragia femoral) y Mariscos de la Península (fuga NH₃), más los 2 datasets del Anexo B.',
+      bloom: 'OE3 · Examinar y ejecutar el modelado matemático (Ec. 1–6)',
+      moment: 'Formativa',
+      weight: 10,
+      deliverable: 'Memoria de cálculo auditada con verificación dimensional y dictámenes Z358.1',
+      pdfRef: 'Cap. 4 (pp. 16–21), Cap. 7 (pp. 35–40), Cap. 15 Anexo B (pp. 82–84)',
+      platRef: 'Escenas 6, 16 y 24 (02:27–02:54 🙋, 07:19–07:47, 11:07–11:36) · #view-cap7'
+    },
+    {
+      id: 'ACT-04',
+      cat: 'Laboratorios',
+      title: 'Laboratorios en Vivo: 4 Simuladores y 12 Presets Calibrados',
+      desc: 'Experimentación interactiva en los 4 simuladores (Larsen PCR, Hemorragia/CAT, Cobertura R_máx/Lavaojos y Triaje START) contrastando los 12 presets industriales.',
+      bloom: 'OE3 · Examinar sensibilidad de parámetros físicos y clínicos',
+      moment: 'Formativa',
+      weight: 5,
+      deliverable: 'Bitácora comparativa de los 12 presets y curvas de sensibilidad',
+      pdfRef: 'Cap. 4–5 (pp. 16–26 · Caso Base EAPSA)',
+      platRef: 'Escenas 9–14 (03:55–06:50 · 🙋 Pausas E10 y E14) · #view-labs (#lab-larsen a #lab-start)'
+    },
+    {
+      id: 'ACT-05',
+      cat: 'Laboratorios',
+      title: 'Laboratorio Computacional: Python Monte Carlo + Auditoría Bash',
+      desc: 'Ejecución reproducible de simulador_brigada_upse.py (N=10 000, P50/P90/P95) y protocolo auditoria_resiliencia_medica.sh (Nmap, Wireshark/tshark, Lynis, Wazuh y Restic 3-2-1-1-0).',
+      bloom: 'OE4 · Contrastar incertidumbre estocástica y ciberresiliencia',
+      moment: 'Formativa',
+      weight: 5,
+      deliverable: 'Salida JSON Monte Carlo interpretada + matriz de hallazgos LOPDP/OT',
+      pdfRef: 'Cap. 8 (pp. 41–47)',
+      platRef: 'Escena 17 (07:48–08:16) · #view-cap8, #svg-wrap-svg_monte_carlo_sim'
+    },
+    {
+      id: 'ACT-06',
+      cat: 'Tareas',
+      title: 'Tarea Gerencial: Análisis Tornado, Estrés y Memorando Ejecutivo',
+      desc: 'Evaluación de sensibilidad univariada/bivariada, 3 escenarios de estrés extremo (nocturno, tráfico 24 min, apagón+VoIP) y Memorando CAPEX USD 12 500 / OPEX USD 3 500 (VAN +USD 40 942).',
+      bloom: 'OE4 · Contrastar palancas de control y viabilidad financiera',
+      moment: 'Formativa',
+      weight: 5,
+      deliverable: 'Memorando Ejecutivo CAPEX/OPEX con prueba de estrés financiero (−30 %)',
+      pdfRef: 'Cap. 9 (pp. 48–52)',
+      platRef: 'Escena 18 (08:17–08:46 · 🙋 Pausa E18) · #view-cap9'
+    },
+    {
+      id: 'ACT-07',
+      cat: 'Tareas',
+      title: 'Tarea Consultoría Senior: Caso CAMELIT S.A. y Hoja de Ruta 30–90–180',
+      desc: 'Resolución bajo incertidumbre para consorcio de 480 trabajadores con 35 % de rotación y triple exposición IESS/LOPDP/COIP: matriz multicriterio (Alt. B = 8.70/10) y plan 30–90–180 días.',
+      bloom: 'OE5 · Descomponer crisis organizacional y diseñar plan táctico',
+      moment: 'Formativa',
+      weight: 5,
+      deliverable: 'Informe de consultoría senior con matriz de hipótesis y gobernanza de cierre',
+      pdfRef: 'Cap. 10 (pp. 53–56)',
+      platRef: 'Escena 19 (08:47–09:16) · #view-cap10'
+    },
+    {
+      id: 'ACT-08',
+      cat: 'Evaluaciones',
+      title: 'Auditoría Jurídico-Operativa y Checklist Autocalificable (16 Ítems)',
+      desc: 'Aplicación del checklist ponderado a 100 puntos (AUD-01 a AUD-16) sobre infraestructura, botiquines Clase B, brigadas, IESS C.D. 513 y ficha clínica seudonimizada LOPDP 2021.',
+      bloom: 'OE1 · Analizar cumplimiento normativo y continuidad offline',
+      moment: 'Sumativa',
+      weight: 10,
+      deliverable: 'Acta de auditoría de 16 ítems (/100 pts) + ficha XABCDE-LOPDP diligenciada',
+      pdfRef: 'Cap. 1 (pp. 4–6), Cap. 15 Anexo C (pp. 84–85)',
+      platRef: 'Escena 24 (11:07–11:36) · #view-cap15, #checklist-box'
+    },
+    {
+      id: 'ACT-09',
+      cat: 'Evaluaciones',
+      title: 'Evaluación Interactiva Nivel Análisis Bloom (Quiz P1–P12)',
+      desc: 'Resolución individual de las 12 preguntas de escenario industrial integrando Larsen, ANSI Z358.1, ATLS, latencias, I_mit, muestreo, KPI-05, XABCDE, AHA, LOPDP, OT y PEARLS.',
+      bloom: 'OE1 (5 %) · OE2 (5 %) · OE3 (5 %) · Evaluación integral Bloom',
+      moment: 'Sumativa',
+      weight: 15,
+      deliverable: 'Reporte de puntaje y retroalimentación verificada de P1 a P12',
+      pdfRef: 'Integración Caps. 1–15',
+      platRef: 'Escenas 25–27 (11:36–13:00 · 🙋 Pausa E26) · #view-quiz, #quiz-container'
+    },
+    {
+      id: 'ACT-10',
+      cat: 'Investigación',
+      title: 'Propuesta de Investigación Aplicada Scopus/SciELO (CEISH-LOPDP)',
+      desc: 'Formulación completa PICO/PECO, diseño cuasi-experimental pre-post, muestra pareada (22 brigadistas), NASA-TLX, plan estadístico (Shapiro-Wilk, Wilcoxon, d de Cohen) y ética CEISH.',
+      bloom: 'OE6 · Diagnosticar brechas científicas con rigor publicable',
+      moment: 'Sumativa',
+      weight: 5,
+      deliverable: 'Protocolo de investigación IMRaD/TREND listo para tesis UPSE o Scopus',
+      pdfRef: 'Cap. 11 (pp. 57–63)',
+      platRef: 'Escena 20 (09:17–09:47) · #view-cap11'
+    },
+    {
+      id: 'ACT-11',
+      cat: 'Proyecto Final',
+      title: 'Proyecto Final Integrador PIR-PAI (6 Semanas · E1–E5 + Rúbrica 5×4)',
+      desc: 'Diseño integral, rediseño espacial, dotación Clase B, simulacro cronometrado, plan offline/LOPDP y defensa oral (15 min) de un Plan de Intervención Rápida para planta o PYME.',
+      bloom: 'OE2 (5 %) · OE4 (5 %) · OE5 (10 %) · OE6 (5 %) · Síntesis analítica',
+      moment: 'Sumativa',
+      weight: 25,
+      deliverable: 'Entregables E1–E5 (100 % del proyecto) + defensa ante tribunal',
+      pdfRef: 'Cap. 12 (pp. 64–69)',
+      platRef: 'Escena 21 (09:48–10:13) · #view-cap12'
+    },
+    {
+      id: 'ACT-12',
+      cat: 'Evaluaciones',
+      title: 'Tablero de 8 KPIs Calibrados, Escalamiento ISO 45001 y PEARLS',
+      desc: 'Construcción del tablero de 8 KPIs (KPI-01 a KPI-08) con metas, alertas rojas, matriz de escalamiento Cláusula 10.2 ISO 45001 y protocolo de debriefing PEARLS / Plus-Delta.',
+      bloom: 'OE6 · Diagnosticar desempeño sistémico y mejora continua',
+      moment: 'Sumativa',
+      weight: 5,
+      deliverable: 'Tablero de 8 KPIs con P90 por turno y acta de debriefing PEARLS',
+      pdfRef: 'Cap. 13 (pp. 70–74)',
+      platRef: 'Escena 22 (10:13–10:44) · #view-cap13'
+    }
+  ];
+
+  const RUBRIC = [
+    {
+      id: 'R1',
+      name: '1. Diagnóstico causal y pertinencia industrial ecuatoriana',
+      weight: 15,
+      levels: {
+        '10.0': 'Descompone con precisión riesgos críticos, vincula mecanismos lesivos con ventanas fisiológicas y justifica prioridades con datos de turno/proceso.',
+        '8.2': 'Identifica correctamente riesgos principales y turnos con relación adecuada entre peligro y lesión, con menor detalle en escenarios extremos.',
+        '6.7': 'Describe riesgos genéricos del sector sin diferenciar áreas críticas, rotación de turnos ni severidad clínica específica.',
+        '4.0': 'Diagnóstico superficial, descontextualizado de la realidad ecuatoriana u omite peligros críticos evidentes.'
+      }
+    },
+    {
+      id: 'R2',
+      name: '2. Rigor espacial e infraestructura de emergencia (Z358.1 / Z308.1)',
+      weight: 20,
+      levels: {
+        '10.0': 'Calcula sin error R_máx con tortuosidad y velocidad efectiva; demuestra cumplimiento ANSI/ISEA Z358.1 (10 s) y Clase B Z308.1 con plano acotado y presupuesto viable.',
+        '8.2': 'Aplica correctamente fórmulas espaciales y estándares en la mayoría de estaciones, con observaciones menores en costos o señalización.',
+        '6.7': 'Usa distancias lineales sin corregir por tortuosidad u obstáculos, o presenta inconsistencias parciales entre plano e inventario.',
+        '4.0': 'No realiza cálculos espaciales, incumple ANSI/ISEA Z358.1 o propone dotaciones incompletas/inviables.'
+      }
+    },
+    {
+      id: 'R3',
+      name: '3. Solidez clínica del protocolo XABCDE y cadena de latencia',
+      weight: 20,
+      levels: {
+        '10.0': 'Integra rigurosamente XABCDE, RCP de alta calidad (AHA 2020), DEA y control hemostático (Stop the Bleed/PHTLS), desglosando roles y tiempos sin brechas.',
+        '8.2': 'Protocolo clínicamente correcto y coherente con guías internacionales, con leves vacíos en transición hacia ECU 911 o turnos reducidos.',
+        '6.7': 'Incluye pasos básicos pero confunde prioridades (p. ej., posterga hemorragia exanguinante) u omite criterios cronometrados.',
+        '4.0': 'Contiene errores clínicos graves que comprometen la supervivencia o carece de secuencia operativa ejecutable.'
+      }
+    },
+    {
+      id: 'R4',
+      name: '4. Análisis cuantitativo de simulacros y métricas de impacto (Ec. 1–6)',
+      weight: 20,
+      levels: {
+        '10.0': 'Procesa con total exactitud aritmética latencias, dispersión/P90, supervivencia Larsen (S_PCR) e índice I_mit; identifica cuellos de botella y mejoras basadas en datos.',
+        '8.2': 'Realiza correctamente la mayoría de cálculos y métricas válidas, aunque el análisis de causa raíz de tiempos extremos es limitado.',
+        '6.7': 'Registra tiempos pero presenta errores en modelos de supervivencia o se limita a promedios sin dispersión ni casos críticos.',
+        '4.0': 'Carece de validación cronometrada, fabrica datos inconsistentes o no aplica ninguna ecuación cuantitativa de la unidad.'
+      }
+    },
+    {
+      id: 'R5',
+      name: '5. Cumplimiento normativo (IESS/LOPDP/offline), APA 7 y defensa analítica',
+      weight: 25,
+      levels: {
+        '10.0': 'Articula D.E. 2393, IESS C.D. 513, LOPDP 2021 (seudonimización) y resiliencia offline (NIST SP 800-82); redacción APA 7 impecable y defensa oral contundente ante contingencias.',
+        '8.2': 'Aplica normativa laboral, privacidad básica y respaldo offline con detalles menores; documento claro APA 7 y defensa oral sólida.',
+        '6.7': 'Cita leyes de forma declarativa sin procedimientos verificables, descuida datos de salud o lee en exceso durante la sustentación.',
+        '4.0': 'Omite obligaciones legales esenciales, vulnera confidencialidad clínica, carece de respaldo offline o muestra incapacidad para explicar cálculos.'
+      }
+    }
+  ];
+
+  let state = {
+    theme: 'light',
+    completed: {},
+    rubric: { R1: '8.2', R2: '8.2', R3: '8.2', R4: '8.2', R5: '10.0' }
+  };
+  let activeFilter = 'Todas';
+
+  function loadState() {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          if (parsed.theme === 'dark' || parsed.theme === 'light') state.theme = parsed.theme;
+          if (parsed.completed && typeof parsed.completed === 'object') state.completed = parsed.completed;
+          if (parsed.rubric && typeof parsed.rubric === 'object') {
+            state.rubric = Object.assign({}, state.rubric, parsed.rubric);
+          }
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute('data-theme', state.theme);
+    const btn = document.getElementById('btn-theme');
+    if (btn) btn.textContent = state.theme === 'dark' ? '☀️ Claro' : '🌙 Oscuro';
+  }
+
+  function updateProgress() {
+    const totalCount = CATALOG.length;
+    let doneCount = 0;
+    let doneWeight = 0;
+    CATALOG.forEach(function (item) {
+      if (state.completed[item.id]) {
+        doneCount += 1;
+        doneWeight += item.weight;
+      }
+    });
+    const pct = Math.round((doneCount / totalCount) * 100);
+    const fill = document.getElementById('progress-fill');
+    const roleEl = document.getElementById('progress-bar-role');
+    const lbl = document.getElementById('progress-label');
+    const kpiDone = document.getElementById('kpi-done');
+    const kpiWeight = document.getElementById('kpi-weight');
+    if (fill) fill.style.width = pct + '%';
+    if (roleEl) roleEl.setAttribute('aria-valuenow', String(pct));
+    if (lbl) lbl.textContent = doneCount + ' de ' + totalCount + ' actividades completadas · ' + pct + ' %';
+    if (kpiDone) kpiDone.textContent = doneCount + ' / ' + totalCount;
+    if (kpiWeight) kpiWeight.textContent = doneWeight + ' % / 100 %';
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function momentBadgeClass(m) {
+    if (m === 'Diagnóstica') return 'b-diag';
+    if (m === 'Formativa') return 'b-form';
+    return 'b-sum';
+  }
+
+  function renderCatalog() {
+    const grid = document.getElementById('catalog-grid');
+    const searchEl = document.getElementById('catalog-search');
+    if (!grid) return;
+    const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+
+    const filtered = CATALOG.filter(function (item) {
+      const catOk = activeFilter === 'Todas' || item.cat === activeFilter;
+      if (!catOk) return false;
+      if (!q) return true;
+      const haystack = [
+        item.id, item.cat, item.title, item.desc,
+        item.bloom, item.moment, item.deliverable,
+        item.pdfRef, item.platRef
+      ].join(' ').toLowerCase();
+      return haystack.indexOf(q) !== -1;
+    });
+
+    if (filtered.length === 0) {
+      grid.innerHTML = '<div class="empty-state">No se encontraron actividades que coincidan con el filtro o búsqueda actual.</div>';
+      return;
+    }
+
+    grid.innerHTML = filtered.map(function (item) {
+      const isDone = !!state.completed[item.id];
+      const pesoTxt = item.weight === 0 ? '0 % (Habilitante)' : item.weight + ' %';
+      return (
+        '<article class="act-card' + (isDone ? ' done' : '') + '" data-cat="' + escapeHtml(item.cat) + '">' +
+          '<div>' +
+            '<div class="act-top">' +
+              '<span class="act-id">' + escapeHtml(item.id) + '</span>' +
+              '<span class="badge b-cat">' + escapeHtml(item.cat) + '</span>' +
+              '<span class="badge ' + momentBadgeClass(item.moment) + '">' + escapeHtml(item.moment) + '</span>' +
+              '<span class="badge b-peso">' + escapeHtml(pesoTxt) + '</span>' +
+            '</div>' +
+            '<h3 class="act-title" style="margin-top:8px;">' + escapeHtml(item.title) + '</h3>' +
+            '<p class="act-desc" style="margin-top:6px;">' + escapeHtml(item.desc) + '</p>' +
+          '</div>' +
+          '<div class="act-meta">' +
+            '<div><strong>Bloom:</strong> ' + escapeHtml(item.bloom) + '</div>' +
+            '<div><strong>Entregable:</strong> ' + escapeHtml(item.deliverable) + '</div>' +
+            '<div><strong>PDF:</strong> ' + escapeHtml(item.pdfRef) + '</div>' +
+            '<div><strong>Plataforma:</strong> ' + escapeHtml(item.platRef) + '</div>' +
+          '</div>' +
+          '<div class="act-footer">' +
+            '<label class="chk-label">' +
+              '<input type="checkbox" data-act-id="' + escapeHtml(item.id) + '"' + (isDone ? ' checked' : '') + ' />' +
+              '<span>Marcar completada</span>' +
+            '</label>' +
+            '<a class="btn-sm" href="./Plataforma_Interactiva_Practica_aplicada_en_primeros1.html" target="_blank" rel="noopener noreferrer">Abrir Plataforma ↗</a>' +
+          '</div>' +
+        '</article>'
+      );
+    }).join('');
+  }
+
+  function classifyScore(score) {
+    if (score >= 9.0) return 'Sobresaliente';
+    if (score >= 7.5) return 'Competente';
+    if (score >= 6.0) return 'En desarrollo';
+    return 'Insuficiente';
+  }
+
+  function updateRubricTotal() {
+    let total = 0;
+    let weightSum = 0;
+    RUBRIC.forEach(function (crit) {
+      const val = parseFloat(state.rubric[crit.id] || '8.2');
+      total += (crit.weight / 100) * val;
+      weightSum += crit.weight;
+    });
+    const label = classifyScore(total);
+    const scoreStr = total.toFixed(2) + ' / 10.00';
+    const out = document.getElementById('rubric-total');
+    const kpiRub = document.getElementById('kpi-rubric');
+    const wSum = document.getElementById('rubric-weight-sum');
+    if (out) out.textContent = scoreStr + ' · ' + label;
+    if (kpiRub) kpiRub.textContent = scoreStr;
+    if (wSum) wSum.textContent = weightSum + ' %';
+  }
+
+  function renderRubric() {
+    const tbody = document.getElementById('rubric-tbody');
+    if (!tbody) return;
+    tbody.innerHTML = RUBRIC.map(function (crit) {
+      const cur = state.rubric[crit.id] || '8.2';
+      return (
+        '<tr>' +
+          '<td><strong>' + escapeHtml(crit.name) + '</strong><br><span class="badge b-peso">' + crit.weight + ' %</span></td>' +
+          '<td>' + escapeHtml(crit.levels['10.0']) + '</td>' +
+          '<td>' + escapeHtml(crit.levels['8.2']) + '</td>' +
+          '<td>' + escapeHtml(crit.levels['6.7']) + '</td>' +
+          '<td>' + escapeHtml(crit.levels['4.0']) + '</td>' +
+          '<td>' +
+            '<select class="rubric-select" data-rubric-id="' + escapeHtml(crit.id) + '" aria-label="Nivel para ' + escapeHtml(crit.name) + '">' +
+              '<option value="10.0"' + (cur === '10.0' ? ' selected' : '') + '>Sobresaliente (10.0)</option>' +
+              '<option value="8.2"' + (cur === '8.2' ? ' selected' : '') + '>Competente (8.2)</option>' +
+              '<option value="6.7"' + (cur === '6.7' ? ' selected' : '') + '>En desarrollo (6.7)</option>' +
+              '<option value="4.0"' + (cur === '4.0' ? ' selected' : '') + '>Insuficiente (4.0)</option>' +
+            '</select>' +
+          '</td>' +
+        '</tr>'
+      );
+    }).join('');
+    updateRubricTotal();
+  }
+
+  function bindEvents() {
+    const btnTheme = document.getElementById('btn-theme');
+    if (btnTheme) {
+      btnTheme.addEventListener('click', function () {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        applyTheme();
+        saveState();
+      });
+    }
+
+    const btnPrint = document.getElementById('btn-print');
+    if (btnPrint) {
+      btnPrint.addEventListener('click', function () {
+        window.print();
+      });
+    }
+
+    const btnResetProg = document.getElementById('btn-reset-progress');
+    if (btnResetProg) {
+      btnResetProg.addEventListener('click', function () {
+        state.completed = {};
+        saveState();
+        updateProgress();
+        renderCatalog();
+      });
+    }
+
+    const filterTabs = document.getElementById('filter-tabs');
+    if (filterTabs) {
+      filterTabs.addEventListener('click', function (ev) {
+        const btn = ev.target.closest('button[data-filter]');
+        if (!btn) return;
+        activeFilter = btn.getAttribute('data-filter') || 'Todas';
+        const allBtns = filterTabs.querySelectorAll('button[data-filter]');
+        allBtns.forEach(function (b) {
+          const isAct = b === btn;
+          b.classList.toggle('active', isAct);
+          b.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        });
+        renderCatalog();
+      });
+    }
+
+    const searchEl = document.getElementById('catalog-search');
+    if (searchEl) {
+      searchEl.addEventListener('input', function () {
+        renderCatalog();
+      });
+    }
+
+    const grid = document.getElementById('catalog-grid');
+    if (grid) {
+      grid.addEventListener('change', function (ev) {
+        const input = ev.target;
+        if (input && input.matches('input[data-act-id]')) {
+          const id = input.getAttribute('data-act-id');
+          state.completed[id] = !!input.checked;
+          saveState();
+          updateProgress();
+          const card = input.closest('.act-card');
+          if (card) card.classList.toggle('done', !!input.checked);
+        }
+      });
+    }
+
+    const rubBody = document.getElementById('rubric-tbody');
+    if (rubBody) {
+      rubBody.addEventListener('change', function (ev) {
+        const sel = ev.target;
+        if (sel && sel.matches('select[data-rubric-id]')) {
+          const rid = sel.getAttribute('data-rubric-id');
+          state.rubric[rid] = sel.value;
+          saveState();
+          updateRubricTotal();
+        }
+      });
+    }
+
+    const btnResetRub = document.getElementById('btn-reset-rubric');
+    if (btnResetRub) {
+      btnResetRub.addEventListener('click', function () {
+        state.rubric = { R1: '8.2', R2: '8.2', R3: '8.2', R4: '8.2', R5: '10.0' };
+        saveState();
+        renderRubric();
+      });
+    }
+  }
+
+  loadState();
+  applyTheme();
+  renderCatalog();
+  renderRubric();
+  updateProgress();
+  bindEvents();
+})();
+</script>
+</body>
+</html>
